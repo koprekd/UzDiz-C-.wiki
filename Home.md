@@ -1,0 +1,1 @@
+Zadaća na kolegiju "Uzorci dizajna". Konzolna aplikacija za iznajmljivanje električnih vozila - neupotrebljiva IRL. Služi za prikaz implementacija uzoraka dizajna i korištenja C# jezika
